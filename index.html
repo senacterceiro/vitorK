@@ -1,0 +1,1337 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cecília Meireles - Poetisa do Modernismo Brasileiro</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            /* Design System Variables */
+            --color-white: rgba(255, 255, 255, 1);
+            --color-black: rgba(0, 0, 0, 1);
+            --color-cream-50: rgba(252, 252, 249, 1);
+            --color-cream-100: rgba(255, 255, 253, 1);
+            --color-gray-200: rgba(245, 245, 245, 1);
+            --color-gray-300: rgba(167, 169, 169, 1);
+            --color-gray-400: rgba(119, 124, 124, 1);
+            --color-slate-500: rgba(98, 108, 113, 1);
+            --color-brown-600: rgba(94, 82, 64, 1);
+            --color-charcoal-700: rgba(31, 33, 33, 1);
+            --color-charcoal-800: rgba(38, 40, 40, 1);
+            --color-slate-900: rgba(19, 52, 59, 1);
+            --color-teal-300: rgba(50, 184, 198, 1);
+            --color-teal-400: rgba(45, 166, 178, 1);
+            --color-teal-500: rgba(33, 128, 141, 1);
+            --color-teal-600: rgba(29, 116, 128, 1);
+            --color-teal-700: rgba(26, 104, 115, 1);
+            --color-teal-800: rgba(41, 150, 161, 1);
+            --color-red-400: rgba(255, 84, 89, 1);
+            --color-red-500: rgba(192, 21, 47, 1);
+            --color-orange-400: rgba(230, 129, 97, 1);
+            --color-orange-500: rgba(168, 75, 47, 1);
+
+            /* Custom Cecília Meireles Palette */
+            --cecilia-blue: #1e40af;
+            --cecilia-gold: #f59e0b;
+            --cecilia-coral: #e11d48;
+            --cecilia-gray-light: #f8fafc;
+            --cecilia-gray-dark: #334155;
+
+            /* Semantic Colors */
+            --color-background: var(--color-cream-50);
+            --color-surface: var(--color-cream-100);
+            --color-text: var(--color-slate-900);
+            --color-text-secondary: var(--color-slate-500);
+            --color-primary: var(--cecilia-blue);
+            --color-primary-hover: #1d4ed8;
+            --color-accent: var(--cecilia-gold);
+            --color-accent-coral: var(--cecilia-coral);
+
+            /* Typography */
+            --font-family-serif: 'Crimson Text', serif;
+            --font-family-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            --font-size-xs: 12px;
+            --font-size-sm: 14px;
+            --font-size-base: 16px;
+            --font-size-lg: 18px;
+            --font-size-xl: 20px;
+            --font-size-2xl: 24px;
+            --font-size-3xl: 30px;
+            --font-size-4xl: 36px;
+            --font-size-5xl: 48px;
+            --font-weight-light: 300;
+            --font-weight-normal: 400;
+            --font-weight-medium: 500;
+            --font-weight-semibold: 600;
+
+            /* Spacing */
+            --space-4: 4px;
+            --space-8: 8px;
+            --space-12: 12px;
+            --space-16: 16px;
+            --space-20: 20px;
+            --space-24: 24px;
+            --space-32: 32px;
+            --space-40: 40px;
+            --space-48: 48px;
+            --space-64: 64px;
+            --space-80: 80px;
+            --space-96: 96px;
+
+            /* Border Radius */
+            --radius-sm: 6px;
+            --radius-base: 8px;
+            --radius-lg: 12px;
+            --radius-xl: 16px;
+
+            /* Shadows */
+            --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.1), 0 1px 2px rgba(0, 0, 0, 0.06);
+            --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+
+            /* Transitions */
+            --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+            --transition-normal: 300ms cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--font-family-sans);
+            font-size: var(--font-size-base);
+            line-height: 1.6;
+            color: var(--color-text);
+            background-color: var(--color-background);
+            overflow-x: hidden;
+        }
+
+        /* Header */
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(30, 64, 175, 0.1);
+            z-index: 1000;
+            transition: all var(--transition-normal);
+        }
+
+        .nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: var(--space-16) var(--space-24);
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .logo {
+            font-family: var(--font-family-serif);
+            font-size: var(--font-size-xl);
+            font-weight: var(--font-weight-semibold);
+            color: var(--color-primary);
+            text-decoration: none;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: var(--space-32);
+        }
+
+        .nav-link {
+            text-decoration: none;
+            color: var(--color-text);
+            font-weight: var(--font-weight-medium);
+            font-size: var(--font-size-sm);
+            transition: color var(--transition-fast);
+            position: relative;
+        }
+
+        .nav-link:hover {
+            color: var(--color-primary);
+        }
+
+        .nav-link.active::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: var(--color-primary);
+            border-radius: 1px;
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            cursor: pointer;
+            color: var(--color-text);
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #f8fafc 0%, #e0e7ff 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: var(--space-64);
+            max-width: 1200px;
+            width: 100%;
+            padding: 0 var(--space-24);
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: radial-gradient(circle at 20% 80%, rgba(30, 64, 175, 0.1) 0%, transparent 50%),
+                            radial-gradient(circle at 80% 20%, rgba(245, 158, 11, 0.1) 0%, transparent 50%);
+        }
+
+        .hero-content {
+            text-align: center;
+            max-width: 600px;
+            flex: 1;
+        }
+
+        .hero-image-placeholder {
+            width: 300px;
+            height: 400px;
+            background: white;
+            border-radius: var(--radius-xl);
+            box-shadow: var(--shadow-lg);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            border: 2px dashed var(--color-primary);
+            transition: all var(--transition-normal);
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+            flex-shrink: 0;
+        }
+
+        .hero-image-placeholder:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-xl);
+            border-color: var(--color-accent);
+        }
+
+        .hero-image-placeholder::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, rgba(30, 64, 175, 0.05) 0%, rgba(245, 158, 11, 0.05) 100%);
+            border-radius: var(--radius-xl);
+        }
+
+        .placeholder-icon {
+            font-size: var(--font-size-5xl);
+            color: var(--color-primary);
+            margin-bottom: var(--space-16);
+            position: relative;
+            z-index: 1;
+        }
+
+        .placeholder-text {
+            font-size: var(--font-size-sm);
+            color: var(--color-text-secondary);
+            text-align: center;
+            font-weight: var(--font-weight-medium);
+            position: relative;
+            z-index: 1;
+            padding: 0 var(--space-16);
+        }
+
+        .placeholder-dimensions {
+            font-size: var(--font-size-xs);
+            color: var(--color-accent);
+            margin-top: var(--space-8);
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-title {
+            font-family: var(--font-family-serif);
+            font-size: var(--font-size-5xl);
+            font-weight: var(--font-weight-semibold);
+            color: var(--color-primary);
+            margin-bottom: var(--space-16);
+            line-height: 1.2;
+        }
+
+        .hero-subtitle {
+            font-size: var(--font-size-xl);
+            color: var(--color-text-secondary);
+            margin-bottom: var(--space-32);
+            font-weight: var(--font-weight-light);
+        }
+
+        .hero-quote {
+            font-family: var(--font-family-serif);
+            font-size: var(--font-size-lg);
+            font-style: italic;
+            color: var(--color-primary);
+            margin-bottom: var(--space-40);
+            position: relative;
+        }
+
+        .hero-quote::before,
+        .hero-quote::after {
+            content: '"';
+            font-size: var(--font-size-3xl);
+            color: var(--color-accent);
+            position: absolute;
+            font-family: var(--font-family-serif);
+        }
+
+        .hero-quote::before {
+            left: -20px;
+            top: -10px;
+        }
+
+        .hero-quote::after {
+            right: -20px;
+            bottom: -20px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: var(--space-16) var(--space-32);
+            background: var(--color-primary);
+            color: white;
+            text-decoration: none;
+            border-radius: var(--radius-lg);
+            font-weight: var(--font-weight-medium);
+            transition: all var(--transition-normal);
+            border: none;
+            cursor: pointer;
+            font-size: var(--font-size-base);
+        }
+
+        .btn:hover {
+            background: var(--color-primary-hover);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: var(--color-primary);
+            border: 2px solid var(--color-primary);
+        }
+
+        .btn-outline:hover {
+            background: var(--color-primary);
+            color: white;
+        }
+
+        /* Section Styles */
+        .section {
+            padding: var(--space-96) 0;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 var(--space-24);
+        }
+
+        .section-title {
+            font-family: var(--font-family-serif);
+            font-size: var(--font-size-4xl);
+            color: var(--color-primary);
+            text-align: center;
+            margin-bottom: var(--space-64);
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -16px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 3px;
+            background: var(--color-accent);
+            border-radius: 2px;
+        }
+
+        /* Biography Timeline */
+        .timeline {
+            position: relative;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: var(--color-primary);
+            transform: translateX(-50%);
+        }
+
+        .timeline-item {
+            position: relative;
+            margin-bottom: var(--space-40);
+            width: 50%;
+        }
+
+        .timeline-item:nth-child(odd) {
+            left: 0;
+            text-align: right;
+            padding-right: var(--space-40);
+        }
+
+        .timeline-item:nth-child(even) {
+            left: 50%;
+            text-align: left;
+            padding-left: var(--space-40);
+        }
+
+        .timeline-content {
+            background: white;
+            padding: var(--space-24);
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-sm);
+            position: relative;
+            transition: all var(--transition-normal);
+        }
+
+        .timeline-content:hover {
+            box-shadow: var(--shadow-lg);
+            transform: translateY(-4px);
+        }
+
+        .timeline-year {
+            font-weight: var(--font-weight-semibold);
+            color: var(--color-primary);
+            font-size: var(--font-size-lg);
+            margin-bottom: var(--space-8);
+        }
+
+        .timeline-dot {
+            position: absolute;
+            width: 16px;
+            height: 16px;
+            background: var(--color-accent);
+            border: 4px solid white;
+            border-radius: 50%;
+            top: 24px;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .timeline-item:nth-child(odd) .timeline-dot {
+            right: -48px;
+        }
+
+        .timeline-item:nth-child(even) .timeline-dot {
+            left: -48px;
+        }
+
+        /* Works Grid */
+        .works-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: var(--space-32);
+            margin-top: var(--space-48);
+        }
+
+        .work-card {
+            background: white;
+            border-radius: var(--radius-xl);
+            padding: var(--space-32);
+            box-shadow: var(--shadow-sm);
+            transition: all var(--transition-normal);
+            cursor: pointer;
+        }
+
+        .work-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .work-year {
+            font-size: var(--font-size-sm);
+            color: var(--color-accent);
+            font-weight: var(--font-weight-semibold);
+            margin-bottom: var(--space-8);
+        }
+
+        .work-title {
+            font-family: var(--font-family-serif);
+            font-size: var(--font-size-2xl);
+            color: var(--color-primary);
+            margin-bottom: var(--space-16);
+        }
+
+        .work-description {
+            color: var(--color-text-secondary);
+            line-height: 1.6;
+        }
+
+        /* Poems Section */
+        .poems-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: var(--space-32);
+            margin-top: var(--space-48);
+        }
+
+        .poem-card {
+            background: white;
+            border-radius: var(--radius-xl);
+            padding: var(--space-32);
+            box-shadow: var(--shadow-sm);
+            transition: all var(--transition-normal);
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .poem-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 4px;
+            height: 100%;
+            background: var(--color-accent);
+        }
+
+        .poem-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .poem-title {
+            font-family: var(--font-family-serif);
+            font-size: var(--font-size-2xl);
+            color: var(--color-primary);
+            margin-bottom: var(--space-16);
+        }
+
+        .poem-preview {
+            font-family: var(--font-family-serif);
+            font-style: italic;
+            color: var(--color-text-secondary);
+            line-height: 1.8;
+            margin-bottom: var(--space-20);
+        }
+
+        /* Gallery */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: var(--space-24);
+            margin-top: var(--space-48);
+        }
+
+        .gallery-item {
+            background: white;
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-sm);
+            transition: all var(--transition-normal);
+        }
+
+        .gallery-item:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .gallery-placeholder {
+            width: 100%;
+            height: 200px;
+            background: linear-gradient(135deg, var(--cecilia-gray-light) 0%, #e2e8f0 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--color-text-secondary);
+            font-size: var(--font-size-sm);
+        }
+
+        .gallery-caption {
+            padding: var(--space-16);
+            font-size: var(--font-size-sm);
+            color: var(--color-text-secondary);
+        }
+
+        /* Quotes */
+        .quotes-section {
+            background: white;
+        }
+
+        .quote-item {
+            background: var(--cecilia-gray-light);
+            padding: var(--space-40);
+            border-radius: var(--radius-xl);
+            margin-bottom: var(--space-32);
+            position: relative;
+            text-align: center;
+        }
+
+        .quote-text {
+            font-family: var(--font-family-serif);
+            font-size: var(--font-size-xl);
+            font-style: italic;
+            color: var(--color-primary);
+            line-height: 1.6;
+        }
+
+        /* Modal */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.8);
+            z-index: 2000;
+            backdrop-filter: blur(5px);
+        }
+
+        .modal.show {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .modal-content {
+            background: white;
+            max-width: 600px;
+            width: 90%;
+            max-height: 80vh;
+            overflow-y: auto;
+            border-radius: var(--radius-xl);
+            padding: var(--space-40);
+            position: relative;
+            animation: modalSlideIn 0.3s ease-out;
+        }
+
+        @keyframes modalSlideIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px) scale(0.9);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+
+        .modal-close {
+            position: absolute;
+            top: var(--space-16);
+            right: var(--space-20);
+            background: none;
+            border: none;
+            font-size: var(--font-size-2xl);
+            cursor: pointer;
+            color: var(--color-text-secondary);
+            line-height: 1;
+        }
+
+        .modal-close:hover {
+            color: var(--color-text);
+        }
+
+        .modal-poem-title {
+            font-family: var(--font-family-serif);
+            font-size: var(--font-size-3xl);
+            color: var(--color-primary);
+            margin-bottom: var(--space-32);
+            text-align: center;
+        }
+
+        .modal-poem-text {
+            font-family: var(--font-family-serif);
+            font-size: var(--font-size-lg);
+            line-height: 2;
+            color: var(--color-text);
+            white-space: pre-line;
+            text-align: center;
+        }
+
+        /* Footer */
+        .footer {
+            background: var(--color-primary);
+            color: white;
+            padding: var(--space-64) 0 var(--space-32);
+            text-align: center;
+        }
+
+        .footer-content {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 var(--space-24);
+        }
+
+        .footer-title {
+            font-family: var(--font-family-serif);
+            font-size: var(--font-size-2xl);
+            margin-bottom: var(--space-24);
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: var(--space-32);
+            margin-bottom: var(--space-32);
+            flex-wrap: wrap;
+        }
+
+        .footer-link {
+            color: white;
+            text-decoration: none;
+            font-size: var(--font-size-sm);
+            opacity: 0.8;
+            transition: opacity var(--transition-fast);
+        }
+
+        .footer-link:hover {
+            opacity: 1;
+        }
+
+        .footer-credits {
+            font-size: var(--font-size-sm);
+            opacity: 0.7;
+            border-top: 1px solid rgba(255, 255, 255, 0.2);
+            padding-top: var(--space-24);
+            margin-top: var(--space-32);
+        }
+
+        /* Mobile Styles */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                background: white;
+                flex-direction: column;
+                padding: var(--space-24);
+                box-shadow: var(--shadow-lg);
+            }
+
+            .nav-links.show {
+                display: flex;
+            }
+
+            .mobile-menu-btn {
+                display: block;
+            }
+
+            .hero-container {
+                flex-direction: column;
+                gap: var(--space-40);
+                text-align: center;
+            }
+
+            .hero-image-placeholder {
+                width: 250px;
+                height: 320px;
+            }
+
+            .hero-title {
+                font-size: var(--font-size-4xl);
+            }
+
+            .hero-quote::before,
+            .hero-quote::after {
+                display: none;
+            }
+
+            .timeline::before {
+                left: 30px;
+            }
+
+            .timeline-item {
+                width: 100%;
+                left: 0 !important;
+                text-align: left !important;
+                padding-left: var(--space-64) !important;
+                padding-right: 0 !important;
+            }
+
+            .timeline-dot {
+                left: 22px !important;
+                right: auto !important;
+            }
+
+            .section {
+                padding: var(--space-64) 0;
+            }
+
+            .section-title {
+                font-size: var(--font-size-3xl);
+                margin-bottom: var(--space-48);
+            }
+        }
+
+        /* Animation Classes */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all var(--transition-normal);
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Scroll to top button */
+        .scroll-top {
+            position: fixed;
+            bottom: var(--space-32);
+            right: var(--space-32);
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: var(--color-primary);
+            color: white;
+            border: none;
+            cursor: pointer;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            font-size: var(--font-size-lg);
+            box-shadow: var(--shadow-lg);
+            transition: all var(--transition-normal);
+            z-index: 1000;
+        }
+
+        .scroll-top.show {
+            display: flex;
+        }
+
+        .scroll-top:hover {
+            background: var(--color-primary-hover);
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <a href="#hero" class="logo">Cecília Meireles</a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#hero" class="nav-link active">Início</a></li>
+                <li><a href="#biografia" class="nav-link">Biografia</a></li>
+                <li><a href="#obras" class="nav-link">Obras</a></li>
+                <li><a href="#poemas" class="nav-link">Poemas</a></li>
+                <li><a href="#galeria" class="nav-link">Galeria</a></li>
+                <li><a href="#legado" class="nav-link">Legado</a></li>
+            </ul>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <span>☰</span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-container">
+            <!-- Image Placeholder -->
+<div class="hero-image-placeholder">
+  <img src="https://portal-assets.icnetworks.org/uploads/picture/file/107810/resized_Cec%C3%ADlia_Meireles_-_Foto_em_alta_2.jpg" alt="Cecília Meireles"
+       style="width: 100%; height: 100%; object-fit: cover; border-radius: var(--radius-xl);">
+</div>
+            
+            <!-- Hero Content -->
+            <div class="hero-content">
+                <h1 class="hero-title fade-in">Cecília Meireles</h1>
+                <p class="hero-subtitle fade-in">1901-1964 • Poetisa do Modernismo Brasileiro</p>
+                <blockquote class="hero-quote fade-in">
+                    Não sou alegre nem sou triste: sou poeta
+                </blockquote>
+                <a href="#biografia" class="btn fade-in">Descobrir sua História</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Biografia Section -->
+    <section id="biografia" class="section">
+        <div class="container">
+            <h2 class="section-title fade-in">Biografia</h2>
+            <div class="timeline">
+                <div class="timeline-item fade-in">
+                    <div class="timeline-content">
+                        <div class="timeline-year">1901</div>
+                        <h3>Nascimento</h3>
+                        <p>Nasce em 7 de novembro no Rio de Janeiro. Criada pela avó açoriana Jacinta Garcia Benevides após perder os pais ainda criança.</p>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+                
+                <div class="timeline-item fade-in">
+                    <div class="timeline-content">
+                        <div class="timeline-year">1917</div>
+                        <h3>Formação</h3>
+                        <p>Forma-se pela Escola Normal do Rio de Janeiro, iniciando sua carreira como professora.</p>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+                
+                <div class="timeline-item fade-in">
+                    <div class="timeline-content">
+                        <div class="timeline-year">1919</div>
+                        <h3>Estreia Literária</h3>
+                        <p>Publica "Espectros", seu primeiro livro com sonetos de influência simbolista.</p>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+                
+                <div class="timeline-item fade-in">
+                    <div class="timeline-content">
+                        <div class="timeline-year">1922</div>
+                        <h3>Casamento</h3>
+                        <p>Casa-se com Fernando Correia Dias, artista português. Tem três filhas: Maria Elvira, Maria Mathilde e uma terceira.</p>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+                
+                <div class="timeline-item fade-in">
+                    <div class="timeline-content">
+                        <div class="timeline-year">1935</div>
+                        <h3>Tragédia Pessoal</h3>
+                        <p>Enfrenta a tragédia do suicídio do marido, evento que marcará profundamente sua obra posterior.</p>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+                
+                <div class="timeline-item fade-in">
+                    <div class="timeline-content">
+                        <div class="timeline-year">1939</div>
+                        <h3>Consagração</h3>
+                        <p>Publica "Viagem", obra que a consagra definitivamente, vencendo o Prêmio Olavo Bilac da Academia Brasileira de Letras.</p>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+                
+                <div class="timeline-item fade-in">
+                    <div class="timeline-content">
+                        <div class="timeline-year">1953</div>
+                        <h3>Viagem à Índia</h3>
+                        <p>Realiza viagem transformadora à Índia, que influenciará suas obras posteriores. Publica "Romanceiro da Inconfidência".</p>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+                
+                <div class="timeline-item fade-in">
+                    <div class="timeline-content">
+                        <div class="timeline-year">1964</div>
+                        <h3>Partida</h3>
+                        <p>Morre em 9 de novembro no Rio de Janeiro, dois dias após seu 63º aniversário. Publica postumamente "Ou isto ou aquilo".</p>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Obras Section -->
+    <section id="obras" class="section">
+        <div class="container">
+            <h2 class="section-title fade-in">Principais Obras</h2>
+            <div class="works-grid">
+                <div class="work-card fade-in">
+                    <div class="work-year">1919</div>
+                    <h3 class="work-title">Espectros</h3>
+                    <p class="work-description">Livro de estreia com sonetos de influência simbolista, marcando o início de sua jornada literária com temas de melancolia e transitoriedade.</p>
+                </div>
+                
+                <div class="work-card fade-in">
+                    <div class="work-year">1939</div>
+                    <h3 class="work-title">Viagem</h3>
+                    <p class="work-description">Marco de sua consagração literária, vencedor do Prêmio Olavo Bilac. Obra que consolida sua síntese entre simbolismo e modernismo.</p>
+                </div>
+                
+                <div class="work-card fade-in">
+                    <div class="work-year">1953</div>
+                    <h3 class="work-title">Romanceiro da Inconfidência</h3>
+                    <p class="work-description">Obra-prima épica sobre a Inconfidência Mineira, demonstrando sua maestria na fusão entre lirismo pessoal e narrativa histórica.</p>
+                </div>
+                
+                <div class="work-card fade-in">
+                    <div class="work-year">1964</div>
+                    <h3 class="work-title">Ou isto ou aquilo</h3>
+                    <p class="work-description">Literatura infantil que revela outra faceta de seu talento, última obra publicada em vida, mostrando sua versatilidade poética.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Poemas Section -->
+    <section id="poemas" class="section">
+        <div class="container">
+            <h2 class="section-title fade-in">Poemas Famosos</h2>
+            <div class="poems-grid">
+                <div class="poem-card fade-in" onclick="openPoem('motivo')">
+                    <h3 class="poem-title">Motivo</h3>
+                    <div class="poem-preview">
+                        Eu canto porque o instante existe<br>
+                        e a minha vida está completa.<br>
+                        Não sou alegre nem sou triste:<br>
+                        sou poeta...
+                    </div>
+                    <button class="btn btn-outline">Ler Completo</button>
+                </div>
+                
+                <div class="poem-card fade-in" onclick="openPoem('retrato')">
+                    <h3 class="poem-title">Retrato</h3>
+                    <div class="poem-preview">
+                        Eu não tinha este rosto de hoje,<br>
+                        assim calmo, assim triste, assim magro,<br>
+                        nem estes olhos tão vazios,<br>
+                        nem o lábio amargo...
+                    </div>
+                    <button class="btn btn-outline">Ler Completo</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galeria Section -->
+    <section id="galeria" class="section">
+        <div class="container">
+            <h2 class="section-title fade-in">Galeria</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item fade-in">
+                    <div class="gallery-placeholder">
+                        <span>📷 Retrato Jovem (1920s)</span>
+                    </div>
+                    <div class="gallery-caption">Cecília Meireles jovem nos anos 1920</div>
+                </div>
+                
+                <div class="gallery-item fade-in">
+                    <div class="gallery-placeholder">
+                        <span>📷 Retrato Madura (1950s)</span>
+                    </div>
+                    <div class="gallery-caption">Cecília Meireles na maturidade</div>
+                </div>
+                
+                <div class="gallery-item fade-in">
+                    <div class="gallery-placeholder">
+                        <span>📝 Manuscrito "Motivo"</span>
+                    </div>
+                    <div class="gallery-caption">Manuscrito original do poema "Motivo"</div>
+                </div>
+                
+                <div class="gallery-item fade-in">
+                    <div class="gallery-placeholder">
+                        <span>📚 Capa "Viagem" (1939)</span>
+                    </div>
+                    <div class="gallery-caption">Primeira edição de "Viagem" (1939)</div>
+                </div>
+                
+                <div class="gallery-item fade-in">
+                    <div class="gallery-placeholder">
+                        <span>🎭 Semana de Arte Moderna</span>
+                    </div>
+                    <div class="gallery-caption">Participantes da Semana de 22</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Frases Célebres -->
+    <section class="section quotes-section">
+        <div class="container">
+            <h2 class="section-title fade-in">Frases Célebres</h2>
+            <div class="quote-item fade-in">
+                <p class="quote-text">"Aprendi com as primaveras a deixar-me cortar e a voltar sempre inteira"</p>
+            </div>
+            <div class="quote-item fade-in">
+                <p class="quote-text">"Liberdade é uma palavra que o sonho humano alimenta"</p>
+            </div>
+            <div class="quote-item fade-in">
+                <p class="quote-text">"Tenho fases, como a lua; fases de ser sozinha, fases de ser só sua"</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Legado Section -->
+    <section id="legado" class="section">
+        <div class="container">
+            <h2 class="section-title fade-in">Legado &amp; Contexto Histórico</h2>
+            <div class="works-grid">
+                <div class="work-card fade-in">
+                    <div class="work-year">Literatura</div>
+                    <h3 class="work-title">Síntese Poética</h3>
+                    <p class="work-description">Cecília realizou uma síntese única entre simbolismo e modernismo, caracterizada pela musicalidade constante e melancolia profunda.</p>
+                </div>
+                
+                <div class="work-card fade-in">
+                    <div class="work-year">Modernismo</div>
+                    <h3 class="work-title">Segunda Geração</h3>
+                    <p class="work-description">Integrou a Segunda Geração Modernista (1930-1945), participando do Grupo Festa como alternativa espiritualista ao movimento.</p>
+                </div>
+                
+                <div class="work-card fade-in">
+                    <div class="work-year">Temas</div>
+                    <h3 class="work-title">Universalidade</h3>
+                    <p class="work-description">Abordou temas universais como transitoriedade, solidão e morte, influenciada pela herança açoriana e experiências orientais.</p>
+                </div>
+                
+                <div class="work-card fade-in">
+                    <div class="work-year">Influência</div>
+                    <h3 class="work-title">Legado Duradouro</h3>
+                    <p class="work-description">Sua obra continua influenciando gerações de poetas, sendo reconhecida pela crítica como uma das mais importantes do Brasil.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <h3 class="footer-title">Cecília Meireles (1901-1964)</h3>
+            <div class="footer-links">
+                
+            </div>
+            <div class="footer-credits">
+                <p>&copy; 2024 Portfolio Cecília Meireles. Feito pelo Vitor.</p>
+                <p>Fontes: Academia Brasileira de Letras, Biblioteca Nacional, biografias oficiais.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal for Poems -->
+    <div id="poemModal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal()">&times;</button>
+            <h2 id="modalPoemTitle" class="modal-poem-title"></h2>
+            <div id="modalPoemText" class="modal-poem-text"></div>
+        </div>
+    </div>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scrollTop" onclick="scrollToTop()">
+        ↑
+    </button>
+
+    <script>
+        // Poems data
+        const poems = {
+            motivo: {
+                title: "Motivo",
+                text: `Eu canto porque o instante existe
+e a minha vida está completa.
+Não sou alegre nem sou triste:
+sou poeta.
+
+Irmão das coisas fugidias,
+não sinto gozo nem tormento.
+Atravesso noites e dias
+no vento.
+
+Se desmorono ou se edifico,
+se permaneço ou me desfaço,
+— não sei, não sei. Não sei se fico
+ou passo.
+
+Sei que canto. E a canção é tudo.
+Tem sangue eterno a asa ritmada.
+E um dia sei que estarei mudo:
+— mais nada.`
+            },
+            retrato: {
+                title: "Retrato",
+                text: `Eu não tinha este rosto de hoje,
+assim calmo, assim triste, assim magro,
+nem estes olhos tão vazios,
+nem o lábio amargo.
+
+Eu não tinha estas mãos sem força,
+tão paradas e frias e mortas;
+eu não tinha este coração
+que nem se mostra.
+
+Eu não dei por esta mudança,
+tão simples, tão certa, tão fácil:
+— Em que espelho ficou perdida
+a minha face?`
+            }
+        };
+
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const navLinks = document.getElementById('navLinks');
+
+        mobileMenuBtn.addEventListener('click', function() {
+            navLinks.classList.toggle('show');
+        });
+
+        // Navigation active state
+        const sections = document.querySelectorAll('section[id]');
+        const navItems = document.querySelectorAll('.nav-link');
+
+        function updateActiveNav() {
+            const scrollY = window.scrollY;
+            
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 100;
+                const sectionHeight = section.offsetHeight;
+                const sectionId = section.getAttribute('id');
+                
+                if (scrollY >= sectionTop && scrollY < sectionTop + sectionHeight) {
+                    navItems.forEach(item => {
+                        item.classList.remove('active');
+                        if (item.getAttribute('href') === `#${sectionId}`) {
+                            item.classList.add('active');
+                        }
+                    });
+                }
+            });
+        }
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                const targetSection = document.querySelector(targetId);
+                const offsetTop = targetSection.offsetTop - 80;
+                
+                window.scrollTo({
+                    top: offsetTop,
+                    behavior: 'smooth'
+                });
+                
+                // Close mobile menu if open
+                navLinks.classList.remove('show');
+            });
+        });
+
+        // Scroll animations
+        function animateOnScroll() {
+            const elements = document.querySelectorAll('.fade-in');
+            
+            elements.forEach(element => {
+                const elementTop = element.getBoundingClientRect().top;
+                const elementVisible = 150;
+                
+                if (elementTop < window.innerHeight - elementVisible) {
+                    element.classList.add('visible');
+                }
+            });
+        }
+
+        // Scroll to top button
+        const scrollTopBtn = document.getElementById('scrollTop');
+
+        function toggleScrollTopBtn() {
+            if (window.scrollY > 300) {
+                scrollTopBtn.classList.add('show');
+            } else {
+                scrollTopBtn.classList.remove('show');
+            }
+        }
+
+        function scrollToTop() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        }
+
+        // Modal functions
+        function openPoem(poemKey) {
+            const poem = poems[poemKey];
+            if (poem) {
+                document.getElementById('modalPoemTitle').textContent = poem.title;
+                document.getElementById('modalPoemText').textContent = poem.text;
+                document.getElementById('poemModal').classList.add('show');
+                document.body.style.overflow = 'hidden';
+            }
+        }
+
+        function closeModal() {
+            document.getElementById('poemModal').classList.remove('show');
+            document.body.style.overflow = '';
+        }
+
+        // Close modal when clicking outside
+        document.getElementById('poemModal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeModal();
+            }
+        });
+
+        // Close modal with Escape key
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                closeModal();
+            }
+        });
+
+        // Event listeners
+        window.addEventListener('scroll', function() {
+            updateActiveNav();
+            animateOnScroll();
+            toggleScrollTopBtn();
+        });
+
+        // Initialize on page load
+        document.addEventListener('DOMContentLoaded', function() {
+            animateOnScroll();
+            updateActiveNav();
+        });
+
+        // Header background on scroll
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('.header');
+            if (window.scrollY > 100) {
+                header.style.backgroundColor = 'rgba(255, 255, 255, 0.98)';
+            } else {
+                header.style.backgroundColor = 'rgba(255, 255, 255, 0.95)';
+            }
+        });
+    </script>
+</body>
+</html>
